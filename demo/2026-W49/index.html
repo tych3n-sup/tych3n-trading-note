@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#00382A">
+<title>tych3n trading note · W49</title>
+<meta name="description" content="中性偏空 · 謹慎做空">
+<meta property="og:title" content="tych3n trading note · W49">
+<meta property="og:description" content="中性偏空 · 謹慎做空">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://tych3n-sup.github.io/tych3n-trading-note/demo/2026-W49/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="canonical" href="https://tych3n-sup.github.io/tych3n-trading-note/demo/2026-W49/">
+<meta property="og:url" content="https://tych3n-sup.github.io/tych3n-trading-note/demo/2026-W49/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant.woff2) format("woff2");font-weight:300 700;font-style:normal;font-display:block}
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant-italic.woff2) format("woff2");font-weight:300 700;font-style:italic;font-display:block}
+@font-face{font-family:"EB Garamond";src:url(fonts/ebgaramond.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:block}
+@font-face{font-family:"TT Serif TC";src:url(fonts/notoserif-tc.woff2) format("woff2");font-weight:300 700;font-style:normal;font-display:block}
+@font-face{font-family:"TT Sans TC";src:url(fonts/notosans-tc.woff2) format("woff2");font-weight:300 700;font-style:normal;font-display:block}
+:root{
+  --green:#006039; --deep:#00382A; --night:#00261C; --line-g:#2F5A4C;
+  --sage:#8FA89C; --mist:#A9BDB2; --ivory:#F4F1EA; --gold:#A37E2C; --champ:#C9A14A;
+  --display:"Cormorant Garamond",Georgia,serif;
+  --num:"EB Garamond","Cormorant Garamond",Georgia,serif;
+  --serif-tc:"TT Serif TC","Noto Serif TC",serif;
+  --sans-tc:"TT Sans TC","Noto Sans TC",sans-serif;
+  --max:880px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--sans-tc);
+  font-weight:350;
+  font-size:16.5px;
+  line-height:1.8;
+  color:var(--ivory);
+  background:radial-gradient(ellipse at 50% 0%,#00432F 0%,var(--deep) 50%,var(--night) 100%) fixed;
+  background-color:var(--night);
+  min-height:100vh;
+  font-variant-numeric:lining-nums tabular-nums;
+}
+a{color:var(--champ);text-decoration:none}
+img{max-width:100%;display:block}
+.sc{font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--champ)}
+b{font-weight:600}
+.wrap{width:min(var(--max),100%);margin:0 auto;padding:0 22px}
+@media(max-width:480px){
+  .nav-inner{padding-top:8px;padding-bottom:8px}
+  .nav a{padding:6px 8px;letter-spacing:.14em;font-size:10.5px}
+  .cv-levels em{font-size:11px;max-width:none}
+}
+
+/* sticky nav */
+.nav{
+  position:sticky;top:0;z-index:40;
+  background:rgba(0,28,20,.88);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  border-bottom:.4px solid var(--line-g);
+}
+.nav-inner{
+  width:min(var(--max),100%);margin:0 auto;
+  display:flex;align-items:center;gap:4px;
+  padding:10px 22px;padding-left:max(22px,env(safe-area-inset-left));
+  padding-right:max(22px,env(safe-area-inset-right));
+  overflow-x:auto;-webkit-overflow-scrolling:touch;
+  scrollbar-width:none;
+}
+.nav-inner::-webkit-scrollbar{display:none}
+.nav a{
+  flex:0 0 auto;color:var(--mist);
+  font-family:var(--display);font-weight:600;font-size:11px;
+  letter-spacing:.22em;text-transform:uppercase;
+  padding:6px 10px;border-radius:0;
+}
+.nav a:hover,.nav a:focus{color:var(--ivory)}
+.nav .nav-home{color:var(--champ);letter-spacing:.28em;padding-left:0}
+.nav{display:flex;align-items:stretch}
+.nav-inner{flex:1;min-width:0}
+.nav a.nav-menu{
+  flex:0 0 auto;align-self:stretch;
+  display:flex;align-items:center;
+  min-height:44px;
+  padding:0 14px 0 max(22px,env(safe-area-inset-left));
+  font-family:var(--display);font-weight:500;font-size:11px;
+  letter-spacing:.18em;text-transform:none;color:var(--champ);
+  border-right:.4px solid var(--line-g);
+  touch-action:manipulation;-webkit-tap-highlight-color:rgba(201,161,74,.18);
+  white-space:nowrap;
+}
+.nav a.nav-menu i{font-style:normal;margin-right:6px;letter-spacing:0}
+.nav a.nav-menu:focus,.nav a.nav-menu:hover{color:var(--ivory)}
+.nav:has(.nav-menu) .nav-inner{padding-left:14px}
+.menu-end{margin:40px 0 8px;text-align:center}
+.menu-end-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  box-sizing:border-box;width:min(100%,320px);
+  min-height:52px;padding:14px 22px;
+  font-family:var(--display);font-weight:500;font-size:14px;
+  letter-spacing:.2em;color:var(--champ);
+  border:.5px solid var(--champ);background:transparent;
+  touch-action:manipulation;-webkit-tap-highlight-color:rgba(201,161,74,.18);
+}
+.menu-end-btn i{font-style:normal;margin-right:8px;letter-spacing:0}
+.menu-end-btn:focus,.menu-end-btn:hover{background:rgba(201,161,74,.08);color:var(--ivory)}
+
+/* archive (past-issues) — only rendered when archive_issues is passed */
+.arch{flex:0 0 auto;display:flex;align-items:center;border-left:.4px solid var(--line-g);position:relative;z-index:46}
+.arch-btn{
+  appearance:none;-webkit-appearance:none;border:0;background:transparent;cursor:pointer;
+  min-height:44px;min-width:44px;padding:0 14px;
+  display:flex;align-items:center;gap:8px;
+  font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--champ);
+}
+.arch-btn:focus{outline:none;color:var(--ivory)}
+.arch-btn[aria-expanded="true"]{color:var(--ivory)}
+.arch-chev{display:inline-block;width:5px;height:5px;border-right:.9px solid currentColor;border-bottom:.9px solid currentColor;transform:rotate(45deg);margin-top:-3px;transition:transform .15s ease}
+.arch-btn[aria-expanded="true"] .arch-chev{transform:rotate(225deg);margin-top:2px}
+.arch-mask{position:fixed;inset:0;z-index:44;background:rgba(0,12,10,.45)}
+.arch-panel{
+  position:fixed;left:0;right:0;z-index:45;
+  background:rgba(0,22,16,.97);
+  -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
+  border-bottom:.4px solid var(--champ);
+  max-height:min(70dvh, 560px);overflow:auto;-webkit-overflow-scrolling:touch;
+  padding:16px 22px 22px;padding-left:max(22px,env(safe-area-inset-left));
+  padding-right:max(22px,env(safe-area-inset-right));
+}
+.arch-head{font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--champ);margin:4px 0 14px}
+.arch-list{list-style:none;margin:0;padding:0}
+.arch-list a{
+  display:grid;grid-template-columns:3.6em 6.4em 1fr auto;gap:10px;align-items:baseline;
+  padding:12px 4px;min-height:44px;border-top:.4px solid var(--line-g);
+  color:var(--ivory);font-family:var(--serif-tc);font-weight:300;letter-spacing:.02em;text-transform:none;
+}
+.arch-list a:hover,.arch-list a:focus{color:var(--ivory)}
+.arch-list a[aria-current="page"]{color:var(--ivory)}
+.arch-list a[aria-current="page"] .arch-lab{color:var(--champ)}
+.arch-lab{font-family:var(--display);font-weight:600;font-size:15px;letter-spacing:.06em;color:var(--champ)}
+.arch-date{font-family:var(--display);font-size:12px;letter-spacing:.08em;color:var(--sage)}
+.arch-ttl{font-size:14.5px;color:var(--mist)}
+.arch-list a[aria-current="page"]{box-shadow:inset 2px 0 0 var(--champ)}
+.arch-list a[aria-current="page"] .arch-ttl{color:var(--ivory)}
+.arch-foot{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:14px;align-items:center}
+.arch-all{display:inline-block;margin-top:0;font-family:var(--display);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mist);border-bottom:.4px solid var(--line-g);padding-bottom:2px}
+.demo-badge{
+  display:inline-block;font-family:var(--display);font-weight:600;font-size:10px;
+  letter-spacing:.2em;color:var(--champ);
+  border:.5px solid var(--champ);padding:2px 7px;line-height:1.4;white-space:nowrap;
+}
+.arch-list .demo-badge{align-self:center;font-size:9px;letter-spacing:.16em}
+.demo-banner{margin:10px 0 0;font-size:13px;color:var(--mist);letter-spacing:.04em;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 10px}
+@media(max-width:640px){
+  .arch-list a{grid-template-columns:3.2em 1fr auto;grid-template-areas:"lab ttl badge" "lab date badge";column-gap:8px;row-gap:2px;padding:11px 2px}
+  .arch-lab{grid-area:lab}
+  .arch-date{grid-area:date;font-size:11px}
+  .arch-ttl{grid-area:ttl;font-size:14px}
+  .arch-list .demo-badge{grid-area:badge}
+  .arch-btn{padding:0 12px}
+}
+@media(min-width:720px){
+  .arch-panel{
+    left:auto;right:max(12px, calc((100vw - var(--max)) / 2));
+    width:min(440px, 92vw);
+    border:.4px solid var(--line-g);border-top:none;
+    padding:18px 20px 20px;
+  }
+}
+
+/* typography helpers */
+.chg{font-family:var(--num);white-space:nowrap}
+.chg i{font-style:normal;font-size:.62em;margin-right:.35em;vertical-align:.12em}
+.chg.up i{color:var(--champ)}.chg.down i{color:var(--sage)}
+.opener{display:flex;align-items:flex-end;gap:18px;margin:0 0 22px;position:relative;padding-bottom:14px}
+.opener::after{content:"";position:absolute;left:0;bottom:0;width:42px;height:1px;background:var(--champ)}
+.op-l{display:flex;flex-direction:column;min-width:52px}
+.op-n{font-family:var(--display);font-weight:300;font-size:36px;line-height:.9;color:var(--champ)}
+.op-sc{font-family:var(--display);font-weight:600;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--mist);margin-top:6px}
+.opener h2{font-family:var(--serif-tc);font-weight:300;font-size:clamp(22px,5vw,28px);letter-spacing:.06em;color:var(--ivory)}
+.sub{display:flex;align-items:baseline;gap:12px;margin:36px 0 14px}
+.sub .op-sc{margin:0;color:var(--champ)}
+.sub-zh{font-family:var(--serif-tc);font-weight:400;font-size:18px;letter-spacing:.08em}
+.prose p{font-size:16.5px;line-height:1.95;text-align:justify;text-justify:inter-character;margin-bottom:14px}
+.prose b{font-weight:400;color:var(--champ)}
+.cap{font-size:12px;line-height:1.65;color:var(--sage);margin-top:10px}
+
+/* cover / hero */
+.hero{padding:36px 0 48px;text-align:center}
+.mono{width:92px;margin:0 auto 18px;line-height:0}
+.mono img{width:100%;height:auto;display:block}
+.m-name{font-family:var(--display);font-weight:500;font-size:clamp(32px,8vw,48px);letter-spacing:.46em;margin-right:-.46em;line-height:1;color:var(--ivory)}
+.m-sub{font-family:var(--display);font-style:italic;font-weight:400;font-size:22px;color:var(--champ);margin-top:6px;letter-spacing:.06em}
+.hair{display:block;width:48px;height:1px;background:var(--champ);margin:18px auto 12px}
+.m-issue{font-family:var(--display);font-weight:500;font-size:11px;letter-spacing:.3em;color:var(--mist)}
+.m-issue span{color:var(--champ);margin:0 8px}
+.cv-head{margin-top:36px}
+.cv-kick{font-size:12px;letter-spacing:.32em;color:var(--mist)}
+.hero h1{font-family:var(--serif-tc);font-weight:300;font-size:clamp(28px,7vw,42px);line-height:1.35;letter-spacing:.05em;margin-top:14px;text-wrap:balance}
+.cv-sub{font-size:15.5px;font-weight:300;color:var(--mist);margin-top:12px;letter-spacing:.03em;max-width:42em;margin-left:auto;margin-right:auto;text-wrap:pretty}
+.cv-bias{margin-top:28px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.cv-bias b{font-family:var(--serif-tc);font-weight:400;font-size:22px;letter-spacing:.12em}
+.cv-bias-n{font-size:13.5px;color:var(--mist);letter-spacing:.08em;max-width:36em}
+.cv-levels{display:grid;grid-template-columns:repeat(3,1fr);margin-top:32px;border-top:1px solid var(--champ);border-bottom:.5px solid var(--line-g)}
+.cv-levels div{text-align:center;padding:18px 8px 16px;display:flex;flex-direction:column;align-items:center}
+.cv-levels div+div{border-left:.5px solid var(--line-g)}
+.cv-levels b{font-family:var(--display);font-weight:300;font-size:clamp(24px,6.4vw,40px);line-height:1.1;margin-top:6px}
+.cv-levels em{font-style:normal;font-size:12px;color:var(--mist);margin-top:6px;line-height:1.5;max-width:11em}
+.cv-focus{margin-top:32px;border-top:1px solid var(--champ);border-bottom:.5px solid var(--line-g);text-align:left}
+.cv-focus .ev-h{border-bottom:0;margin:0;padding:14px 4px 4px}
+.cv-focus .fr{display:grid;grid-template-columns:4.8em 1fr;gap:12px;align-items:baseline;padding:12px 4px;border-top:.5px solid var(--line-g)}
+.cv-focus .fr .sc{white-space:nowrap}
+.cv-focus .fr .x{font-size:14.5px;color:var(--ivory);line-height:1.6}
+.cv-cap{margin-top:10px;font-family:var(--num);font-size:13px;color:var(--mist)}
+.cv-cap .sc{font-size:10px}
+.cv-bottom{display:grid;grid-template-columns:200px 1fr;gap:36px;margin-top:36px;align-items:start;text-align:left}
+.cv-dial{text-align:center}
+.cv-dial svg{width:180px;max-width:100%;margin:0 auto}
+.cv-dial p{font-family:var(--serif-tc);font-size:14px;color:var(--ivory);margin:8px 0 0;letter-spacing:.06em}
+.cv-dial small{display:block;font-size:11px;color:var(--sage);letter-spacing:.03em}
+.ev-h{border-bottom:1px solid var(--champ);padding-bottom:8px;margin-bottom:4px}
+.ev{display:grid;grid-template-columns:4.6em 3.4em 1fr;gap:8px;align-items:baseline;padding:8px 0;border-bottom:.5px solid var(--line-g)}
+.ev-d{font-size:13px;color:var(--mist)}
+.ev-t{font-family:var(--num);font-size:15px;color:var(--champ)}
+.ev-x{font-size:14px;color:var(--ivory);line-height:1.5}
+.ev.done{opacity:.45}
+@media(max-width:640px){
+  .cv-bottom{grid-template-columns:1fr;gap:28px}
+  .cv-dial svg{width:160px}
+  .ev{grid-template-columns:4.2em 3.2em 1fr}
+}
+
+/* sections */
+.sec{padding:48px 0 8px;scroll-margin-top:56px}
+.sec + .sec{border-top:.5px solid var(--line-g);margin-top:28px}
+
+/* tables */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0 8px}
+.t{width:100%;border-collapse:collapse;min-width:560px}
+.t th{font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--champ);text-align:right;padding:0 8px 10px;border-bottom:1px solid var(--champ);white-space:nowrap}
+.t td{font-family:var(--num);font-size:15.5px;text-align:right;padding:8px;border-bottom:.5px solid var(--line-g);white-space:nowrap}
+.t .l{text-align:left}
+.t td.tk{font-family:var(--display);font-weight:600;letter-spacing:.14em;font-size:13.5px;color:var(--ivory)}
+.t td.strong{color:var(--ivory);font-weight:600}
+@media(max-width:560px){
+  .t{min-width:0}
+  .t th{font-size:10px;letter-spacing:.08em;padding:0 5px 8px}
+  .t td{font-size:13.5px;padding:7px 5px}
+  .t .hide-sm{display:none}
+}
+
+/* charts */
+.shots{display:flex;flex-direction:column;gap:22px;margin-top:22px}
+.shot{margin:0}
+.shot-label{font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--champ);margin:0 0 8px}
+.shot-frame{border:.5px solid var(--champ);background:#000;cursor:zoom-in;line-height:0}
+.shot-frame img{width:100%;height:auto;display:block}
+.shot-ph{min-height:180px;display:flex;align-items:center;justify-content:center;color:var(--champ);font-family:var(--serif-tc);letter-spacing:.28em}
+.shot-hint{font-size:11px;color:var(--sage);margin-top:6px;letter-spacing:.06em}
+
+/* plan */
+.plan-bias{display:flex;flex-wrap:wrap;align-items:baseline;gap:14px;padding:0 0 14px;border-bottom:.5px solid var(--line-g)}
+.plan-bias b{font-family:var(--serif-tc);font-weight:400;font-size:20px;letter-spacing:.08em}
+.plan-bias span:last-child{margin-left:auto;font-size:13.5px;color:var(--mist)}
+.su{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:16px 0;border-bottom:.5px solid var(--line-g)}
+.su-l b{font-family:var(--display);font-weight:500;font-size:22px;letter-spacing:.08em;display:block;line-height:1.2}
+.side{font-size:11px}
+.su-n{font-family:var(--serif-tc);font-size:16px;letter-spacing:.03em;margin-bottom:4px}
+.su-row{display:grid;grid-template-columns:7.2em 1fr;column-gap:8px;align-items:baseline;font-size:14.5px;line-height:1.7;color:#DCE3DD}
+.su-row .sc{display:block;width:auto;font-size:10px;color:var(--sage);letter-spacing:.22em}
+.watch{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.w{border-top:1px solid var(--champ);padding-top:10px}
+.w .sc{font-size:10px}
+.w h4{font-family:var(--serif-tc);font-weight:400;font-size:16px;margin:6px 0 6px;letter-spacing:.04em}
+.w p{font-size:13.5px;line-height:1.7;color:#DCE3DD;margin:0}
+@media(max-width:700px){
+  .su{grid-template-columns:1fr;gap:6px}
+  .watch{grid-template-columns:1fr 1fr}
+  .plan-bias span:last-child{margin-left:0;flex-basis:100%}
+}
+@media(max-width:420px){.watch{grid-template-columns:1fr}}
+
+/* heatmap */
+.heat{display:flex;flex-direction:column}
+.hrow{display:grid;grid-template-columns:72px 1fr;border-bottom:.5px solid var(--line-g);padding:10px 0;gap:8px}
+.hrow:first-child{border-top:1px solid var(--champ)}
+.hg{display:flex;align-items:center;font-size:11px}
+.hcells{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+.hc{padding:10px 12px;min-height:64px}
+.hc b{display:block;font-family:var(--display);font-weight:600;font-size:17px;letter-spacing:.06em;line-height:1.2}
+.hc span{display:block;font-size:12.5px;line-height:1.45;margin-top:4px;color:#E6DCC3}
+.hc.bear{background:rgba(0,15,12,.55);box-shadow:inset 0 0 0 .5px var(--line-g)}
+.hc.bear span{color:var(--mist)}
+.hc.key{background:rgba(201,161,74,.16);box-shadow:inset 0 0 0 .5px rgba(201,161,74,.55)}
+.hc.bull{background:transparent;box-shadow:inset 0 0 0 .6px var(--ivory)}
+.hc.event{background:transparent;box-shadow:inset 0 0 0 .5px var(--champ)}
+.hc.event b{color:var(--champ)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:12px;font-size:12px;color:var(--sage)}
+.hc-dot{display:inline-block;width:9px;height:9px;margin-right:6px;vertical-align:-1px}
+.hc-dot.bear{background:var(--deep);box-shadow:inset 0 0 0 .5px var(--line-g)}
+.hc-dot.key{background:rgba(201,161,74,.4)}
+.hc-dot.event{box-shadow:inset 0 0 0 .5px var(--champ)}
+@media(max-width:520px){
+  .hrow{grid-template-columns:1fr}
+  .hg{margin-bottom:2px}
+}
+
+/* summary */
+.summary{margin-top:40px;text-align:center;padding:0 8px}
+.summary em{font-family:var(--display);text-transform:none;letter-spacing:.04em;font-size:13px}
+.summary h3{font-family:var(--serif-tc);font-weight:300;font-size:clamp(22px,5vw,28px);letter-spacing:.06em;margin:12px 0 14px}
+.summary p{font-family:var(--serif-tc);font-weight:300;font-size:16px;line-height:2;color:#E6EAE3}
+.summary::after{content:"";display:block;width:42px;height:1px;background:var(--champ);margin:18px auto 0}
+ol.next{list-style:none;margin-top:4px}
+ol.next li{font-size:14.5px;padding:8px 0;border-bottom:.5px solid var(--line-g)}
+ol.next li span{display:inline-block;width:28px;font-family:var(--display);color:var(--champ);font-size:16px}
+.disc{margin:40px 0 24px;font-size:12px;line-height:1.7;color:var(--sage)}
+.disc p{margin-bottom:8px}
+.disc b{font-family:var(--display);font-weight:600;letter-spacing:.12em;color:var(--champ);font-size:11px}
+
+.site-foot{text-align:center;padding:8px 0 36px;padding-bottom:max(36px,env(safe-area-inset-bottom));font-size:12px;letter-spacing:.1em;color:var(--sage)}
+.site-foot i{font-style:normal;color:var(--champ);margin:0 8px}
+
+/* lightbox */
+.lb{display:none;position:fixed;inset:0;z-index:80;background:rgba(0,12,10,.94);align-items:center;justify-content:center;padding:16px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:100%;object-fit:contain;border:.5px solid var(--champ);background:#000}
+.lb-cap{position:absolute;bottom:16px;left:0;right:0;text-align:center;color:var(--mist);font-family:var(--display);letter-spacing:.2em;font-size:11px;text-transform:uppercase}
+
+/* Narrow screens: the 880px column goes full-bleed, and .hero/.sec padding shorthand
+   zeroes wrap's side padding — so inset content here. Desktop look is unchanged. */
+@media(max-width:880px){
+  .wrap,.hero,.sec,.site-foot{
+    padding-left:max(22px, env(safe-area-inset-left));
+    padding-right:max(22px, env(safe-area-inset-right));
+  }
+  .nav-inner{
+    padding-right:max(22px, env(safe-area-inset-right));
+  }
+  .nav:not(:has(.nav-menu)) .nav-inner{
+    padding-left:max(22px, env(safe-area-inset-left));
+  }
+  .nav a.nav-menu{
+    padding-left:max(22px, env(safe-area-inset-left));
+  }
+}
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+<nav class="nav" aria-label="章節">
+  <a class="nav-menu" href="../"><i>←</i>主選單</a>
+  <div class="nav-inner">
+    <a class="nav-home" href="#cover">tych3n</a>
+    <a href="#s-recap">I 回顧</a><a href="#s-btc">II BTC</a><a href="#s-eth">III ETH</a><a href="#s-gold">IV 金</a><a href="#s-nq">V NQ</a><a href="#s-mu">VI MU</a><a href="#s-plan">VII 計畫</a><a href="#s-sum">VIII 總結</a>
+    
+  </div>
+  
+  <div class="arch">
+    <button type="button" class="arch-btn" id="archBtn" aria-expanded="false" aria-controls="archPanel" aria-haspopup="dialog">
+      <span class="arch-week">W49</span>
+      <span class="arch-chev" aria-hidden="true"></span>
+    </button>
+  </div>
+  
+</nav>
+
+<div class="arch-mask" id="archMask" hidden></div>
+<div class="arch-panel" id="archPanel" hidden role="dialog" aria-label="前幾週週報導覽">
+  <div class="arch-head">前幾週週報導覽</div>
+  <ul class="arch-list">
+    
+    <li>
+      <a href="../2026-W49/" aria-current="page">
+        <span class="arch-lab">W49</span>
+        <span class="arch-date">2026.12.02</span>
+        <span class="arch-ttl">中性偏空 · 謹慎做空</span>
+        
+      </a>
+    </li>
+    
+    <li>
+      <a href="../2026-W48/">
+        <span class="arch-lab">W48</span>
+        <span class="arch-date">2026.11.25</span>
+        <span class="arch-ttl">中性偏空 · 謹慎做空</span>
+        
+      </a>
+    </li>
+    
+  </ul>
+  <div class="arch-foot">
+    <a class="arch-all" href="../">主選單</a>
+    <a class="arch-all" href="../weekly/">全部週報</a>
+  </div>
+</div>
+
+
+<header class="hero wrap" id="cover">
+  <div class="mono"><img src="img/logo.webp" alt="tych3n"></div>
+  <div class="m-name">TYCH3N</div>
+  <div class="m-sub">trading note</div>
+  <i class="hair"></i>
+  <div class="m-issue">N° II · 2 · XII · MMXXVI<span>·</span>WEEK XLIX</div>
+  <div class="cv-head">
+    <div class="cv-kick">每週市場筆記　11/30（一）– 12/6（日）</div>
+    
+    <h1>中性偏空 · 謹慎做空</h1>
+    <p class="cv-sub">BTC、ETH 夾在流動性區間，沒有好單；黃金等下方等低的反應再找多，NQ 和 MU 等位置到了再找空。</p>
+  </div>
+  <div class="cv-bias"><span class="sc">Market Bias</span><b>中性偏空</b><span class="cv-bias-n">BTC、ETH 不做 · 黃金找多 · NQ、MU 找空</span></div>
+  
+  <div class="cv-focus">
+    <div class="sc ev-h">本週標的</div>
+    <div class="fr"><span class="sc">BTC</span><span class="x">夾在上下流動性之間，沒有好單</span></div><div class="fr"><span class="sc">ETH</span><span class="x">流動性結構跟 BTC 一樣</span></div><div class="fr"><span class="sc">Gold</span><span class="x">上方流動性已掃，往等低 ~3,552 靠近，預期強反應後找多</span></div><div class="fr"><span class="sc">NQ</span><span class="x">雙底反彈到 ~27,500，等阻力突破後在 ~28,800 附近找空</span></div><div class="fr"><span class="sc">MU</span><span class="x">M 頭跌破，回測後找空</span></div>
+  </div>
+  
+</header>
+
+
+
+<section class="sec wrap" id="s-recap">
+  <div class="opener"><div class="op-l"><span class="op-n">I</span><span class="op-sc">Recap</span></div><h2>本週回顧</h2></div>
+  
+  <div class="prose"><p>BTC 日線現價約 <b>60,108</b>，在 <b>59,800</b> 這個前低附近來回震盪。ETH 跟 BTC 是同一種流動性結構，價格夾在上方等高和下方等低之間。</p><p>黃金現價 <b>3,606.8</b>，上方流動性已經被掃過，正往下方等低 <b>~3,552</b> 靠近。NQ 在雙底之後反彈到 <b>~27,500</b>；MU 則是 M 頭跌破，等回測再往下。</p></div>
+  
+  
+</section>
+
+<section class="sec wrap" id="s-btc">
+  <div class="opener"><div class="op-l"><span class="op-n">II</span><span class="op-sc">Crypto</span></div><h2>BTC 觀點</h2></div>
+  
+  <div class="prose"><p>日線：現價約 <b>60,108</b>，在 <b>59,800</b> 這個前低附近來回震盪。圖上其他畫線：<b>94,185</b> / <b>84,353.6</b> / <b>73,653.8</b> / <b>48,852.2</b>。</p><p>1H：四條綠線標出流動性——上方等高 <b>~64,600</b> / <b>~62,200</b>，下方等低 <b>~57,200</b> / <b>~55,100</b>，白線是 <b>59,800</b>。價格夾在這個流動性區間中間，目前沒有好的單可做。</p></div>
+  <div class="shots">
+  <figure class="shot">
+    <figcaption class="shot-label">BTCUSDT · 1D</figcaption>
+    
+      <div class="shot-frame" data-full="img/btc-1d.webp" data-label="BTCUSDT · 1D" role="button" tabindex="0" aria-label="放大 BTCUSDT · 1D"><img src="img/btc-1d.webp" alt="BTCUSDT · 1D"></div>
+    
+  </figure>
+  <figure class="shot">
+    <figcaption class="shot-label">BTCUSDT · 1H</figcaption>
+    
+      <div class="shot-frame" data-full="img/btc-1h.webp" data-label="BTCUSDT · 1H" role="button" tabindex="0" aria-label="放大 BTCUSDT · 1H"><img src="img/btc-1h.webp" alt="BTCUSDT · 1H"></div>
+    
+  </figure></div>
+  <p class="shot-hint">點圖可放大　·　tych3n 原圖 · TradingView</p>
+  
+</section>
+
+<section class="sec wrap" id="s-eth">
+  <div class="opener"><div class="op-l"><span class="op-n">III</span><span class="op-sc">Crypto</span></div><h2>ETH 觀點</h2></div>
+  
+  <div class="prose"><p>1H：現價 <b>1,672</b>。上方有三個等高 <b>~1,755</b> / <b>~1,845</b> / <b>~1,858</b>，下方兩個等低 <b>~1,607</b> / <b>~1,537</b>，黃線在 <b>1,824.94</b>。流動性結構跟 BTC 一樣。</p></div>
+  <div class="shots">
+  <figure class="shot">
+    <figcaption class="shot-label">ETHUSDT · 1H</figcaption>
+    
+      <div class="shot-frame" data-full="img/eth-1h.webp" data-label="ETHUSDT · 1H" role="button" tabindex="0" aria-label="放大 ETHUSDT · 1H"><img src="img/eth-1h.webp" alt="ETHUSDT · 1H"></div>
+    
+  </figure></div>
+  
+  
+</section>
+
+<section class="sec wrap" id="s-gold">
+  <div class="opener"><div class="op-l"><span class="op-n">IV</span><span class="op-sc">Metals</span></div><h2>黃金觀點</h2></div>
+  
+  <div class="prose"><p>1H（OANDA）：現價 <b>3,606.8</b>。上方流動性已經被掃過，價格正往下方等低 <b>~3,552</b> 漂移。預期在那裡會有強烈反應，反應出來之後找多。</p><p>黃線畫的路徑：先掃 <b>~3,540</b>，再收回 <b>3,605</b>。</p></div>
+  <div class="shots">
+  <figure class="shot">
+    <figcaption class="shot-label">XAUUSD · 1H · OANDA</figcaption>
+    
+      <div class="shot-frame" data-full="img/xau-1h.webp" data-label="XAUUSD · 1H · OANDA" role="button" tabindex="0" aria-label="放大 XAUUSD · 1H · OANDA"><img src="img/xau-1h.webp" alt="XAUUSD · 1H · OANDA"></div>
+    
+  </figure></div>
+  
+  
+</section>
+
+<section class="sec wrap" id="s-nq">
+  <div class="opener"><div class="op-l"><span class="op-n">V</span><span class="op-sc">Index</span></div><h2>NQ 觀點</h2></div>
+  
+  <div class="prose"><p>4H（CME）：現價 <b>27,329.5</b>。雙底之後反彈到 <b>~27,500</b>。計畫：等阻力突破，再到 <b>~28,800</b> 附近找空。</p></div>
+  <div class="shots">
+  <figure class="shot">
+    <figcaption class="shot-label">NQ · 4H · CME</figcaption>
+    
+      <div class="shot-frame" data-full="img/nq-4h.webp" data-label="NQ · 4H · CME" role="button" tabindex="0" aria-label="放大 NQ · 4H · CME"><img src="img/nq-4h.webp" alt="NQ · 4H · CME"></div>
+    
+  </figure></div>
+  
+  
+</section>
+
+<section class="sec wrap" id="s-mu">
+  <div class="opener"><div class="op-l"><span class="op-n">VI</span><span class="op-sc">Stock</span></div><h2>MU 觀點</h2></div>
+  
+  <div class="prose"><p>4H（Micron）：現價 <b>732.10</b>。M 頭跌破，回測之後再下跌。fib 0.5 <b>769.09</b> 與 0.618 <b>761.40</b> 跟前支撐重疊，是要觀察做空的位置。目標：黃線 <b>453.84</b>，以及 fib 投影 <b>1 = 548.09</b>、<b>1.414 = 365.10</b>。</p></div>
+  <div class="shots">
+  <figure class="shot">
+    <figcaption class="shot-label">MU · 4H · Micron</figcaption>
+    
+      <div class="shot-frame" data-full="img/mu-4h.webp" data-label="MU · 4H · Micron" role="button" tabindex="0" aria-label="放大 MU · 4H · Micron"><img src="img/mu-4h.webp" alt="MU · 4H · Micron"></div>
+    
+  </figure></div>
+  
+  
+</section>
+
+<section class="sec wrap" id="s-plan">
+  <div class="opener"><div class="op-l"><span class="op-n">VII</span><span class="op-sc">Setups</span></div><h2>本週計畫</h2></div>
+  
+  <div class="plan-bias"><span class="sc">Bias</span><b>中性偏空</b><span>BTC、ETH 不做 · 黃金找多 · NQ、MU 找空</span></div>
+  <div class="setups">
+    <div class="su"><div class="su-l"><span class="sc side">no trade</span><b>BTC</b></div>
+      <div class="su-r"><div class="su-n">不做，夾在流動性區間</div>
+        <div class="su-row"><span class="sc">Now</span>59,800 附近，夾在上下流動性之間</div><div class="su-row"><span class="sc">Above</span>等高 ~64,600 / ~62,200</div><div class="su-row"><span class="sc">Below</span>等低 ~57,200 / ~55,100</div></div></div>
+    <div class="su"><div class="su-l"><span class="sc side">watch</span><b>ETH</b></div>
+      <div class="su-r"><div class="su-n">流動性結構跟 BTC 一樣</div>
+        <div class="su-row"><span class="sc">Now</span>現價 1,672，夾在上下流動性之間</div><div class="su-row"><span class="sc">Above</span>等高 ~1,755 / ~1,845 / ~1,858；黃線 1,824.94</div><div class="su-row"><span class="sc">Below</span>等低 ~1,607 / ~1,537</div></div></div>
+    <div class="su"><div class="su-l"><span class="sc side">long</span><b>XAU</b></div>
+      <div class="su-r"><div class="su-n">等下方等低的反應，再找多</div>
+        <div class="su-row"><span class="sc">If</span>往下靠近等低 ~3,552</div><div class="su-row"><span class="sc">Then</span>預期強烈反應，反應出來後找多</div><div class="su-row"><span class="sc">Path</span>黃線：掃 ~3,540，再收回 3,605</div></div></div>
+    <div class="su"><div class="su-l"><span class="sc side">short</span><b>NQ</b></div>
+      <div class="su-r"><div class="su-n">等阻力突破，再找空</div>
+        <div class="su-row"><span class="sc">Now</span>雙底反彈到 ~27,500（現價 27,329.5）</div><div class="su-row"><span class="sc">If</span>等阻力突破</div><div class="su-row"><span class="sc">Then</span>~28,800 附近找空</div></div></div>
+    <div class="su"><div class="su-l"><span class="sc side">short</span><b>MU</b></div>
+      <div class="su-r"><div class="su-n">回測後找空</div>
+        <div class="su-row"><span class="sc">Now</span>M 頭跌破，現價 732.10</div><div class="su-row"><span class="sc">If</span>回測 fib 0.5 769.09 / 0.618 761.40，跟前支撐重疊</div><div class="su-row"><span class="sc">TP</span>黃線 453.84；fib 投影 1 = 548.09、1.414 = 365.10</div></div></div>
+  </div>
+  
+  
+</section>
+
+<section class="sec wrap" id="s-sum">
+  <div class="opener"><div class="op-l"><span class="op-n">VIII</span><span class="op-sc">Summary</span></div><h2>總結</h2></div>
+  
+  <div class="summary">
+    <span class="sc">Summary</span>
+    <h3>中性偏空 · 謹慎做空</h3>
+    <p>BTC、ETH 夾在流動性區間中間，沒有好單。黃金等下方等低 ~3,552 的反應，反應出來再找多。NQ 等阻力突破，再到 ~28,800 附近找空；MU 等回測 769.09 / 761.40 再找空，目標 453.84 與 fib 投影。</p>
+  </div>
+  <div class="sub"><span class="op-sc">Next</span><span class="sub-zh">下期追蹤</span></div>
+  <ol class="next"><li><span>I</span>BTC：59,800 上下的流動性（~62,200 / ~64,600、~57,200 / ~55,100）哪一邊先被掃。</li><li><span>II</span>ETH：1,672 夾在 ~1,607 / ~1,537 與 ~1,755 / ~1,845 / ~1,858 之間，哪一邊先被掃。</li><li><span>III</span>黃金：~3,552 等低的反應，有沒有走出掃 ~3,540、收回 3,605 的路徑。</li><li><span>IV</span>NQ：阻力有沒有突破，突破後 ~28,800 附近的反應。</li><li><span>V</span>MU：有沒有回測 769.09 / 761.40，之後往 453.84、548.09、365.10 走。</li></ol>
+  
+  <div class="menu-end">
+    <a class="menu-end-btn" href="../"><i>←</i>主選單</a>
+  </div>
+  
+  
+</section>
+
+
+
+<footer class="site-foot wrap"><span>tych3n trading note</span></footer>
+
+<div class="lb" id="lb" hidden aria-modal="true" role="dialog">
+  <img alt="">
+  <div class="lb-cap"></div>
+</div>
+<script>
+(function(){
+  var lb=document.getElementById('lb');
+  var img=lb.querySelector('img');
+  var cap=lb.querySelector('.lb-cap');
+  function open(src,label){
+    img.src=src; img.alt=label||''; cap.textContent=label||'';
+    lb.hidden=false; lb.classList.add('on'); document.body.style.overflow='hidden';
+  }
+  function close(){
+    lb.classList.remove('on'); lb.hidden=true; img.src=''; document.body.style.overflow='';
+  }
+  document.querySelectorAll('.shot-frame[data-full]').forEach(function(el){
+    el.addEventListener('click', function(){ open(el.getAttribute('data-full'), el.getAttribute('data-label')); });
+    el.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); open(el.getAttribute('data-full'), el.getAttribute('data-label')); }});
+  });
+  lb.addEventListener('click', close);
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') close(); });
+})();
+</script>
+<script>
+
+(function(){
+  var btn=document.getElementById('archBtn');
+  if(!btn) return;
+  var panel=document.getElementById('archPanel');
+  var mask=document.getElementById('archMask');
+  var nav=btn.closest('.nav');
+  function place(){
+    if(!nav) return;
+    panel.style.top=Math.round(nav.getBoundingClientRect().bottom)+'px';
+  }
+  function open(){
+    panel.hidden=false; mask.hidden=false;
+    btn.setAttribute('aria-expanded','true');
+    place();
+    document.documentElement.style.overflow='hidden';
+  }
+  function close(){
+    panel.hidden=true; mask.hidden=true;
+    btn.setAttribute('aria-expanded','false');
+    document.documentElement.style.overflow='';
+  }
+  btn.addEventListener('click', function(e){ e.preventDefault(); e.stopPropagation(); panel.hidden?open():close(); });
+  if(mask) mask.addEventListener('click', close);
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') close(); });
+  window.addEventListener('resize', function(){ if(!panel.hidden) place(); }, {passive:true});
+})();
+</script>
+</body>
+</html>
